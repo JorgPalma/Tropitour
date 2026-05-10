@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+}
+
+body {
+  background:
+    radial-gradient(circle closest-side at 60% 43%, #bb0033 26%, rgba(187,0,51,0) 27%),
+    radial-gradient(circle closest-side at 40% 43%, #b03 26%, rgba(187,0,51,0) 27%),
+    radial-gradient(circle closest-side at 42% 22%, #d35 43%, rgba(221,51,85,0) 45%),
+    radial-gradient(circle closest-side at 58% 22%, #d35 43%, rgba(221,51,85,0) 45%),
+    radial-gradient(circle closest-side at 50% 35%, #d35 32%, rgba(221,51,85,0) 27%),
+
+    radial-gradient(circle closest-side at 60% 43%, #b03 26%, rgba(187,0,51,0) 27%) 50px 50px,
+    radial-gradient(circle closest-side at 40% 43%, #b03 26%, rgba(187,0,51,0) 27%) 50px 50px,
+    radial-gradient(circle closest-side at 40% 22%, #d35 40%, rgba(221,51,85,0) 45%) 52px 50px,
+    radial-gradient(circle closest-side at 60% 22%, #d35 40%, rgba(221,51,85,0) 45%) 48px 50px,
+    radial-gradient(circle closest-side at 50% 35%, #d35 30%, rgba(221,51,85,0) 37%) 50px 50px;
+    background-color:#b03;
+    background-size:100px 100px;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 760px;
+  padding: 36px;
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.25);
+}
+
+.badge {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: #bb0033;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+h2 {
+  font-size: clamp(3rem, 9vw, 6rem);
+  color: #fff;
+  margin-bottom: 24px;
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 26px;
+  color: #fff;
+}
+
+.countdown div {
+  padding: 10px 12px;
+  border-radius: 22px;
+  background: rgba(0,0,0,0.35);
+}
+
+.countdown span {
+  display: block;
+  font-size: clamp(2rem, 7vw, 4rem);
+  font-weight: bold;
+}
+
+.countdown small {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.message {
+  font-size: 1.1rem;
+  margin-bottom: 28px;
+}
+
+.spotify-box {
+  padding: 24px;
+  border-radius: 24px;
+  background: rgba(0,0,0,0.35);
+}
+
+.spotify-box h3 {
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+#song-title {
+  margin-bottom: 16px;
+  color: #fff;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 24px;
+    border-radius: 24px;
+  }
+
+  .countdown {
+    grid-template-columns: 1fr;
+  }
+}
